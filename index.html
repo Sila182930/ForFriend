@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>I Love You</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="Card">
+    <div class="head_card">Robot Detect</div>
+    <div class="cal">5 × 2</div>
+        <div class="choicebox">
+            <button class="choice" id="choice1">15</button>
+            <button class="choice" id="choice3">25</button>
+            <button class="choice" id="choice2" onclick="showPopup()">10</button>
+            <button class="choice" id="choice4">20</button>
+        </div>
+</div>
+<div class="popup">
+    <div class="text">Good Boy</div>
+</div>
+    <script>
+        function showPopup() {
+            const popup = document.querySelector('.popup');
+            popup.classList.add('active');
+        }
+        // ปิด popup เมื่อคลิกที่ popup
+        document.querySelector('.popup').addEventListener('click', function() {
+            this.classList.remove('active');
+        });
+    </script>
+</body>
+</html>
